@@ -1,4 +1,4 @@
-/* Tablet-specific tweaks */
-h1 { font-size: 1.75rem; }
-.nav li { display: inline-block; }
-.container { max-width: 900px; }
+body { font-size:18px; }
+header h1 { font-size:26px; }
+.main-nav li { display:inline-block; margin-right:20px; }
+main { width:90%; margin:auto; }
